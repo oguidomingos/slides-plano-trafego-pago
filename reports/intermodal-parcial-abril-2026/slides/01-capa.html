@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 01 - Capa</title>
+  <link rel="stylesheet" href="../assets/report.css">
+  <script src="../assets/report-data.js"></script>
+  <script src="../assets/report-nav.js" defer></script>
+</head>
+<body>
+  <main class="cover">
+    <section class="cover-panel brand">
+      <div class="eyebrow">Parcial do mês</div>
+      <h1 data-bind="title">Relatório Parcial - Intermodal 2026</h1>
+      <p>
+        Leitura executiva do início da campanha, com foco em tração, eficiência de
+        tráfego e próximos dados a extrair para sustentar valor percebido pelo cliente.
+      </p>
+      <div class="period" data-bind="period">27 de março de 2026 a 6 de abril de 2026</div>
+    </section>
+
+    <section class="cover-panel light">
+      <div class="hero-grid">
+        <article class="metric-card">
+          <div class="label">Campanha</div>
+          <div class="value" data-bind="campaign">INTERMODAL 2026</div>
+        </article>
+        <article class="metric-card">
+          <div class="label">Investimento</div>
+          <div class="value" data-bind="metrics.spend">R$ 725,84</div>
+        </article>
+        <article class="metric-card">
+          <div class="label">Cliques</div>
+          <div class="value" data-bind="metrics.clicks">560</div>
+        </article>
+        <article class="metric-card">
+          <div class="label">Conversões</div>
+          <div class="value" data-bind="metrics.conversions">6</div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

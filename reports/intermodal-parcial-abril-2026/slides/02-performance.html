@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 02 - Performance</title>
+  <link rel="stylesheet" href="../assets/report.css">
+  <script src="../assets/report-data.js"></script>
+  <script src="../assets/report-nav.js" defer></script>
+</head>
+<body>
+  <main class="slide">
+    <header class="header">
+      <div class="section">Performance parcial</div>
+      <h1>Os números do início da campanha já mostram tração real</h1>
+      <p>
+        O recorte atual ainda é agregado em nível de campanha, mas já permite medir
+        alcance, custo do tráfego e o primeiro sinal de geração de conversões.
+      </p>
+    </header>
+
+    <section class="kpi-grid">
+      <article class="kpi">
+        <div class="label">Investimento</div>
+        <div class="value" data-bind="metrics.spend">R$ 725,84</div>
+        <div class="sub">Baixo desembolso para validar resposta inicial.</div>
+      </article>
+      <article class="kpi">
+        <div class="label">Impressões</div>
+        <div class="value" data-bind="metrics.impressions">6.642</div>
+        <div class="sub">Marca já entrou em circulação com escala relevante.</div>
+      </article>
+      <article class="kpi">
+        <div class="label">Cliques</div>
+        <div class="value" data-bind="metrics.clicks">560</div>
+        <div class="sub">Volume suficiente para ler aderência de criativo e oferta.</div>
+      </article>
+      <article class="kpi">
+        <div class="label">CTR</div>
+        <div class="value" data-bind="metrics.ctr">8,43%</div>
+        <div class="sub">Bom sinal de interesse para uma campanha de ativação.</div>
+      </article>
+      <article class="kpi">
+        <div class="label">CPC médio</div>
+        <div class="value" data-bind="metrics.cpc">R$ 1,30</div>
+        <div class="sub">Eficiência forte na compra de tráfego.</div>
+      </article>
+      <article class="kpi">
+        <div class="label">Conversões</div>
+        <div class="value" data-bind="metrics.conversions">6</div>
+        <div class="sub">
+          Taxa de conversão estimada:
+          <strong data-bind="computed.conversionRate">1,07%</strong>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-2" style="margin-top: 24px;">
+      <article class="panel soft">
+        <h3>Custo por conversão estimado</h3>
+        <div class="big-quote" data-bind="computed.costPerConversion">R$ 120,97</div>
+        <div class="note">
+          Conta simples com base no CSV atual: investimento dividido por conversões.
+        </div>
+      </article>
+      <article class="panel accent">
+        <h3>Leitura imediata</h3>
+        <p>
+          O gargalo ainda não está em gerar clique barato. O próximo salto de valor
+          vem de identificar quais audiências, termos e contextos convertem melhor.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
