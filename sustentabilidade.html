@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-In Logística | Corte 80% do CO2 e 30% do Custo Logístico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;color:#2D3748;line-height:1.65;background:#fff}
+        .container{max-width:1080px;margin:0 auto;padding:0 24px}
+        .hero{background:linear-gradient(135deg,#0A1628 0%,#132D50 100%);color:#fff;padding:80px 24px 72px}
+        .hero .container{max-width:860px;text-align:center}
+        .hero-badge{display:inline-block;background:rgba(0,168,107,.15);color:#00D68F;font-size:13px;font-weight:600;padding:6px 16px;border-radius:20px;margin-bottom:24px;letter-spacing:.3px}
+        .hero h1{font-size:clamp(28px,4.5vw,46px);font-weight:800;line-height:1.15;margin-bottom:20px;letter-spacing:-.5px}
+        .hero h1 span{color:#00D68F}
+        .hero p{font-size:clamp(16px,2vw,19px);color:#B0C4DE;max-width:680px;margin:0 auto 36px;line-height:1.55}
+        .btn-primary{display:inline-block;background:#00A86B;color:#fff;font-size:16px;font-weight:700;padding:16px 36px;border-radius:8px;text-decoration:none;transition:background .2s,transform .2s;border:none;cursor:pointer;letter-spacing:.2px}
+        .btn-primary:hover{background:#008F5A;transform:translateY(-1px)}
+        .hero-trust{margin-top:28px;font-size:13px;color:#7A9CC6}
+        .section{padding:72px 24px}
+        .section-alt{background:#F5F7FA}
+        .section-label{font-size:13px;font-weight:700;color:#00A86B;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px}
+        .section-title{font-size:clamp(24px,3.5vw,36px);font-weight:800;line-height:1.2;margin-bottom:16px;letter-spacing:-.3px;color:#0A1628}
+        .section-subtitle{font-size:17px;color:#556677;max-width:640px;margin-bottom:48px;line-height:1.6}
+        .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:40px}
+        .card{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:32px 28px;transition:box-shadow .2s}
+        .card:hover{box-shadow:0 8px 30px rgba(0,0,0,.06)}
+        .card-icon{font-size:28px;margin-bottom:16px}
+        .card h3{font-size:18px;font-weight:700;color:#0A1628;margin-bottom:10px}
+        .card p{font-size:15px;color:#556677;line-height:1.6}
+        .sim-section{background:linear-gradient(180deg,#F5F7FA 0%,#EDF1F7 100%);padding:80px 24px}
+        .sim-box{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:48px 40px;max-width:920px;margin:0 auto;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+        .sim-intro{font-size:16px;color:#556677;max-width:700px;margin-bottom:40px;line-height:1.65}
+        .sim-slider-area{background:#F8FAFC;border-radius:12px;padding:32px;margin-bottom:36px;border:1px dashed #CBD5E0;text-align:center}
+        .sim-slider-label{font-size:14px;font-weight:600;color:#718096;margin-bottom:12px}
+        .sim-slider-placeholder{height:8px;background:linear-gradient(90deg,#00A86B 40%,#E2E8F0 40%);border-radius:4px;margin:20px 0;position:relative}
+        .sim-slider-dot{width:24px;height:24px;background:#00A86B;border:3px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,168,107,.3);position:absolute;top:-8px;left:38%}
+        .sim-slider-value{font-size:36px;font-weight:800;color:#0A1628;margin:16px 0 4px}
+        .sim-slider-unit{font-size:14px;color:#718096}
+        .sim-comparison{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:36px}
+        .sim-col{padding:28px 24px;border-radius:12px;text-align:center}
+        .sim-col-road{background:#FFF5F5;border:1px solid #FED7D7}
+        .sim-col-sea{background:#F0FFF4;border:1px solid #C6F6D5}
+        .sim-col-icon{font-size:36px;margin-bottom:12px}
+        .sim-col-value{font-size:28px;font-weight:800;margin-bottom:4px}
+        .sim-col-road .sim-col-value{color:#C53030}
+        .sim-col-sea .sim-col-value{color:#00A86B}
+        .sim-col-desc{font-size:13px;color:#718096;line-height:1.5}
+        .sim-logic{background:#F8FAFC;border-radius:10px;padding:24px 28px;margin-bottom:32px;border-left:4px solid #00A86B}
+        .sim-logic h4{font-size:16px;font-weight:700;color:#0A1628;margin-bottom:10px}
+        .sim-logic p{font-size:14px;color:#556677;line-height:1.65;margin-bottom:8px}
+        .sim-logic p:last-child{margin-bottom:0}
+        .sim-logic strong{color:#0A1628}
+        .impact-box{background:linear-gradient(135deg,#0A1628 0%,#1B3A5C 100%);border-radius:12px;padding:40px 36px;text-align:center;color:#fff}
+        .impact-number{font-size:clamp(48px,8vw,72px);font-weight:800;color:#00D68F;line-height:1;margin-bottom:8px}
+        .impact-title{font-size:18px;font-weight:700;margin-bottom:12px;color:#fff}
+        .impact-text{font-size:15px;color:#B0C4DE;max-width:520px;margin:0 auto;line-height:1.6}
+        .form-section{background:linear-gradient(135deg,#132D50 0%,#0A1628 100%);padding:80px 24px;color:#fff}
+        .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;max-width:960px;margin:0 auto;align-items:start}
+        .form-copy h2{font-size:clamp(24px,3.5vw,34px);font-weight:800;line-height:1.2;margin-bottom:16px}
+        .form-copy h2 span{color:#00D68F}
+        .form-copy p{font-size:16px;color:#B0C4DE;line-height:1.6;margin-bottom:24px}
+        .form-copy ul{list-style:none;padding:0}
+        .form-copy ul li{font-size:15px;color:#B0C4DE;padding:8px 0;padding-left:28px;position:relative}
+        .form-copy ul li::before{content:"✓";position:absolute;left:0;color:#00D68F;font-weight:700}
+        .form-card{background:#fff;border-radius:12px;padding:36px 32px;color:#2D3748}
+        .form-card h3{font-size:18px;font-weight:700;color:#0A1628;margin-bottom:24px}
+        .form-field{margin-bottom:16px}
+        .form-field label{display:block;font-size:13px;font-weight:600;color:#556677;margin-bottom:6px}
+        .form-field input,.form-field select{width:100%;padding:12px 14px;border:1px solid #E2E8F0;border-radius:8px;font-size:15px;font-family:'Inter',sans-serif;transition:border-color .2s;background:#fff;color:#2D3748}
+        .form-field input:focus,.form-field select:focus{outline:none;border-color:#00A86B;box-shadow:0 0 0 3px rgba(0,168,107,.1)}
+        .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+        .btn-form{width:100%;padding:16px;font-size:16px;margin-top:8px}
+        .form-disclaimer{font-size:12px;color:#718096;margin-top:12px;text-align:center}
+        .auth-section{padding:80px 24px;background:#fff}
+        .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:48px 0;position:relative}
+        .step{text-align:center;padding:0 16px;position:relative}
+        .step::after{content:"";position:absolute;top:24px;right:-50%;width:100%;height:2px;background:#E2E8F0}
+        .step:last-child::after{display:none}
+        .step-num{width:48px;height:48px;background:#F0FFF4;color:#00A86B;font-size:18px;font-weight:800;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;position:relative;z-index:1;border:2px solid #00A86B}
+        .step h4{font-size:15px;font-weight:700;color:#0A1628;margin-bottom:6px}
+        .step p{font-size:13px;color:#718096;line-height:1.5}
+        .stats-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;margin-top:56px;padding-top:48px;border-top:1px solid #E2E8F0}
+        .stat{text-align:center}
+        .stat-value{font-size:clamp(28px,4vw,36px);font-weight:800;color:#0A1628}
+        .stat-value span{color:#00A86B}
+        .stat-label{font-size:13px;color:#718096;margin-top:4px}
+        .footer{background:#0A1628;color:#7A9CC6;padding:40px 24px;text-align:center;font-size:13px}
+        .footer a{color:#00D68F;text-decoration:none}
+        @media(max-width:768px){
+            .hero{padding:56px 20px 48px}
+            .sim-comparison{grid-template-columns:1fr}
+            .form-grid{grid-template-columns:1fr;gap:40px}
+            .steps{grid-template-columns:1fr 1fr;gap:32px}
+            .step::after{display:none}
+            .form-row{grid-template-columns:1fr}
+            .sim-box{padding:28px 20px}
+            .stats-strip{grid-template-columns:repeat(2,1fr)}
+        }
+        @media(max-width:480px){
+            .steps{grid-template-columns:1fr}
+            .section{padding:56px 16px}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== SEÇÃO 1: HERO ==================== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">ESG + Eficiência Financeira</div>
+            <h1>Corte <span>até 80% das emissões de CO2</span> e reduza até 30% do custo logístico</h1>
+            <p>A cabotagem Log-In coloca sua carga em navios de grande escala. Você reduz a pegada de carbono do Escopo 3 e paga menos pelo frete.</p>
+            <a href="#simulador" class="btn-primary">Simule seu impacto ESG</a>
+        </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 2: O PROBLEMA ==================== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-label">O risco invisível</div>
+            <h2 class="section-title">Os três grandes custos</h2>
+            <p class="section-subtitle">O frete unicamente rodoviário possui custos que nem sempre aparecem no orçamento.</p>
+
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>A pressão ESG</h3>
+                    <p>Investidores, auditorias e grandes compradores já exigem relatórios de Escopo 3. Quem não apresentar números concretos de redução perde contratos e acesso a capital.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💰</div>
+                    <h3>O mito do "custo verde"</h3>
+                    <p>A crença de que sustentabilidade custa caro vem de quem nunca somou o TCO completo da rodovia: diesel, pedágio, avarias, seguro, roubo de carga. A conta real surpreende.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Os imprevistos</h3>
+                    <p>No mar, sua carga viaja em contêiner lacrado, dentro de um navio. Sem desvio, sem sinistro, sem prejuízo. O seguro reflete isso e sua margem continua alta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 3: SIMULADOR ==================== -->
+    <style>
+        input[type=range] {
+            -webkit-appearance: none; 
+            width: 100%; 
+            background: transparent; 
+        }
+        input[type=range]:focus {
+            outline: none;
+        }
+        /* Estilo da "bolinha" do controle (Thumb) */
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #00A86B;
+            border: 3px solid #fff;
+            box-shadow: 0 2px 8px rgba(0,168,107,0.4);
+            cursor: pointer;
+            margin-top: -8px; /* Ajuste para centralizar na barra */
+        }
+        input[type=range]::-moz-range-thumb {
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #00A86B;
+            border: 3px solid #fff;
+            box-shadow: 0 2px 8px rgba(0,168,107,0.4);
+            cursor: pointer;
+        }
+        /* Estilo da barra (Track) */
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+    </style>
+
+    <section class="sim-section" id="simulador">
+        <div class="container" style="max-width:960px">
+            <div style="text-align:center;margin-bottom:48px">
+                <div class="section-label">Simulador interativo</div>
+                <h2 class="section-title">Calcule o impacto real da sua operação</h2>
+            </div>
+
+            <div class="sim-box">
+                <p class="sim-intro">Use o controle abaixo. Insira quantos contêineres você movimenta por mês. Veja, lado a lado, o que acontece com suas emissões de CO₂ no modal unicamente rodoviário e na cabotagem Log-In.</p>
+
+                <div class="sim-slider-area">
+                    <label for="volumeCarga" class="sim-slider-label" style="display:block;cursor:pointer;">ARRASTE PARA DEFINIR SEU VOLUME MENSAL</label>
+                    <div class="sim-slider-value" id="valorVolumeTxt">50</div>
+                    <div class="sim-slider-unit">contêineres / mês</div>
+                    
+                    <div style="position:relative;margin:24px auto;max-width:400px">
+                        <input type="range" id="volumeCarga" min="1" max="500" value="50" step="1">
+                    </div>
+                    
+                    <div style="display:flex;justify-content:space-between;max-width:400px;margin:0 auto;font-size:12px;color:#A0AEC0">
+                        <span>1 TEU</span>
+                        <span>500 TEUs</span>
+                    </div>
+                </div>
+
+                <div class="sim-comparison">
+                    <div class="sim-col sim-col-road">
+                        <div class="sim-col-icon">🚛</div>
+                        <div class="sim-col-value" id="txtCaminhoes">50 caminhões</div>
+                        <div class="sim-col-desc">Cada contêiner exige um caminhão exclusivo, queimando diesel na estrada.<br><strong style="color:#C53030">Índice: 101,2 gCO₂/t.km</strong></div>
+                    </div>
+                    <div class="sim-col sim-col-sea">
+                        <div class="sim-col-icon">🚢</div>
+                        <div class="sim-col-value" id="txtFracaoNavio">1,58% do navio</div>
+                        <div class="sim-col-desc">Sua carga ocupa uma fração mínima de um navio com 3.158 TEUs de capacidade.<br><strong style="color:#00A86B">Índice: 20,0 gCO₂/t.km</strong></div>
+                    </div>
+                </div>
+
+                <div class="sim-logic">
+                    <h4>Por que a diferença é tão grande?</h4>
+                    <p>Na rodovia, <strong>1 contêiner = 1 caminhão</strong> queimando diesel sozinho. A emissão total é sua.</p>
+                    <p>Na Log-In, sua carga embarca em um navio com capacidade para <strong>3.158 contêineres</strong>. A emissão de carbono atribuída a você é apenas a fração que ocupa.</p>
+                    <p>Essa é a lógica da diluição: <strong>quanto maior a escala do navio, menor a emissão por contêiner.</strong> Funciona com 1 TEU ou com 500.</p>
+                </div>
+
+                <div class="impact-box">
+                    <div class="impact-number">−80%</div>
+                    <div class="impact-title">Redução de Pegada de Carbono (Escopo 3)</div>
+                    <p class="impact-text" style="margin-bottom:24px;">Ao migrar da rodovia para a cabotagem Log-In, sua operação emite até 80% menos CO₂. Esse número entra direto no seu relatório ESG, com metodologia auditável.</p>
+                    
+                    <div style="background:rgba(255,255,255,0.08); border-radius:12px; padding:20px; display:inline-block; border:1px solid rgba(255,255,255,0.15);">
+                        <span style="font-size:14px; color:#B0C4DE; display:block; margin-bottom:4px;">Para o volume selecionado de <strong id="resumoVolume" style="color:#fff;">50</strong> contêineres, você poupa aprox.:</span>
+                        <strong id="txtEconomiaCO2" style="font-size:26px; color:#00D68F; font-weight:800;">4.060 Toneladas de CO₂</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const slider = document.getElementById("volumeCarga");
+        const valorVolumeTxt = document.getElementById("valorVolumeTxt");
+        const txtCaminhoes = document.getElementById("txtCaminhoes");
+        const txtFracaoNavio = document.getElementById("txtFracaoNavio");
+        const resumoVolume = document.getElementById("resumoVolume");
+        const txtEconomiaCO2 = document.getElementById("txtEconomiaCO2");
+
+        // Hard Data da Log-In Logística
+        const capacidadeNavio = 3158; 
+        const indiceRodoviario = 101.2;
+        const indiceLogin = 20.0;
+
+        function atualizarSimulador() {
+            let conteineres = parseInt(slider.value);
+            
+            // 1. Atualiza os textos simples
+            valorVolumeTxt.textContent = conteineres;
+            resumoVolume.textContent = conteineres;
+
+            // 2. Lógica de Caminhões (Trata singular/plural)
+            if (conteineres === 1) {
+                txtCaminhoes.textContent = "1 caminhão";
+            } else {
+                txtCaminhoes.textContent = conteineres + " caminhões";
+            }
+
+            // 3. Lógica do Navio (Ocupação baseada na classe Evolution)
+            let percentualOcupacao = ((conteineres / capacidadeNavio) * 100).toFixed(2);
+            txtFracaoNavio.textContent = percentualOcupacao.replace('.', ',') + "% do navio";
+
+            // 4. Lógica Financeira/Ambiental (Economia em Toneladas)
+            let emissaoRod = Math.round(conteineres * indiceRodoviario);
+            let emissaoLog = Math.round(conteineres * indiceLogin);
+            let economia = emissaoRod - emissaoLog;
+            txtEconomiaCO2.textContent = economia.toLocaleString('pt-BR') + " Toneladas de CO₂";
+            
+            // 5. Atualiza a cor de preenchimento da barra visual do input range
+            let percent = ((conteineres - slider.min) / (slider.max - slider.min)) * 100;
+            slider.style.background = `linear-gradient(to right, #00A86B 0%, #00A86B ${percent}%, #E2E8F0 ${percent}%, #E2E8F0 100%)`;
+        }
+
+        // Executa quando o utilizador arrasta e no carregamento inicial da página
+        slider.addEventListener("input", atualizarSimulador);
+        window.addEventListener("DOMContentLoaded", atualizarSimulador);
+    </script>
+
+    <!-- ==================== SEÇÃO 4: FORMULÁRIO ==================== -->
+    <section class="form-section" id="formulario">
+        <div class="form-grid">
+            <div class="form-copy">
+                <div class="section-label" style="color:#00D68F">Próximo passo</div>
+                <h2>Você já viu a economia ambiental. <span>Agora veja a financeira.</span></h2>
+                <p>Solicite um estudo de viabilidade para a sua rota. Nossa equipe calcula a economia real em frete, seguro e prazo, com dados específicos da sua operação.</p>
+                <ul>
+                    <li>Comparativo completo: rodovia vs. cabotagem</li>
+                    <li>Projeção de redução de CO₂ para seu relatório ESG</li>
+                    <li>Estimativa de economia por rota</li>
+                    <li>Análise de viabilidade operacional</li>
+                </ul>
+            </div>
+            <div class="form-card">
+                <h3>Solicite seu estudo de viabilidade</h3>
+                <form>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label>Nome completo</label>
+                            <input type="text" placeholder="Seu nome">
+                        </div>
+                        <div class="form-field">
+                            <label>Cargo</label>
+                            <input type="text" placeholder="Ex.: Diretor de Logística">
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label>Empresa</label>
+                        <input type="text" placeholder="Nome da empresa">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label>E-mail corporativo</label>
+                            <input type="email" placeholder="seu@empresa.com.br">
+                        </div>
+                        <div class="form-field">
+                            <label>Telefone</label>
+                            <input type="tel" placeholder="(00) 00000-0000">
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label>Rota (origem - destino)</label>
+                        <input type="text" placeholder="Ex.: São Paulo - Manaus">
+                    </div>
+                    <div class="form-field">
+                        <label>Volume mensal estimado</label>
+                        <select>
+                            <option value="">Selecione a faixa</option>
+                            <option>1 a 10 TEUs</option>
+                            <option>11 a 50 TEUs</option>
+                            <option>51 a 200 TEUs</option>
+                            <option>201 a 500 TEUs</option>
+                            <option>Acima de 500 TEUs</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary btn-form">Solicitar Estudo de Viabilidade Gratuito</button>
+                    <p class="form-disclaimer">Análise gratuita, sem compromisso. Seus dados são confidenciais.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 5: AUTORIDADE ==================== -->
+    <section class="auth-section">
+        <div class="container">
+            <div style="text-align:center">
+                <div class="section-label">Porta a Porta</div>
+                <h2 class="section-title">Como funciona a operação</h2>
+                <p class="section-subtitle" style="margin-left:auto;margin-right:auto">Coletamos na origem, transportamos por mar e entregamos no destino. Quatro passos. Uma operação integrada.</p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h4>Coleta</h4>
+                    <p>Nossa frota rodoviária retira a carga na sua origem.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h4>Consolidação</h4>
+                    <p>A carga segue para o Terminal de Vila Velha (TVV) e embarca em um dos nossos navios.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h4>Cabotagem</h4>
+                    <p>O navio faz o trecho de longa distância pela costa brasileira.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <h4>Entrega</h4>
+                    <p>No destino, sua carga é desembarcada e entregue por rodovia até o ponto final.</p>
+                </div>
+            </div>
+
+
+            <div style="text-align:center;margin-top:56px">
+                <a href="#formulario" class="btn-primary">Solicitar Estudo de Viabilidade</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Log-In Logística Integrada S.A. &bull; Grupo MSC &bull; <a href="#">Política de Privacidade</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

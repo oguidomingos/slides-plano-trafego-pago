@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intermodal - Estimativa Realista de Funil</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: clamp(14px, 1.02vw, 17px);
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(30, 58, 95, 0.08);
+    }
+    .data-table th,
+    .data-table td {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 10px 9px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .data-table th {
+      color: #334155;
+      background: #f8fafc;
+      font-size: clamp(11px, 0.9vw, 13px);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .funnel-steps {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      margin-top: 8px;
+      font-weight: 700;
+      color: #1e3a5f;
+      font-size: clamp(13px, 0.95vw, 15px);
+      text-transform: uppercase;
+    }
+    .funnel-arrow {
+      color: #10b981;
+      font-size: 18px;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">PARTE FINAL DO CTR</div>
+      <h1 class="slide-title">Estimativa de Funil Meta Ads (modelo realista)</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="card" style="padding: 18px;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Investimento</th>
+            <th>Impressões</th>
+            <th>Thruplays (20%)</th>
+            <th>Cliques MOFU</th>
+            <th>Leads</th>
+            <th>BOFU qualificados</th>
+            <th>Oportunidades</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>R$ 10.000</td>
+            <td>100.000</td>
+            <td>20.000</td>
+            <td>2.500</td>
+            <td>200</td>
+            <td>80</td>
+            <td><strong>16</strong></td>
+          </tr>
+          <tr>
+            <td>R$ 30.000</td>
+            <td>300.000</td>
+            <td>60.000</td>
+            <td>7.500</td>
+            <td>600</td>
+            <td>240</td>
+            <td><strong>48</strong></td>
+          </tr>
+          <tr>
+            <td>R$ 50.000</td>
+            <td>500.000</td>
+            <td>100.000</td>
+            <td>12.500</td>
+            <td>1.000</td>
+            <td>400</td>
+            <td><strong>80</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="two-cols mt-24" style="gap: 20px; align-items: start;">
+      <div class="card">
+        <h3 class="mb-8">Premissas novas</h3>
+        <table class="data-table" style="margin-top: 6px;">
+          <thead>
+            <tr><th>Métrica</th><th>Valor utilizado</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>CPM</td><td>R$ 100</td></tr>
+            <tr><td>CTR MOFU</td><td>2,5%</td></tr>
+            <tr><td>Conversão clique → lead</td><td>8%</td></tr>
+            <tr><td>Conversão lead → BOFU</td><td>40%</td></tr>
+            <tr><td>Conversão BOFU → oportunidade</td><td>20%</td></tr>
+            <tr><td>Qualificação no BOFU</td><td>90%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card" style="border-left-color:#10b981;">
+        <h3 class="mb-8">Leitura rápida para o cliente</h3>
+        <table class="data-table" style="margin-top: 6px;">
+          <thead>
+            <tr><th>Etapa</th><th>O que acontece</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Topo (vídeo)</strong></td><td>Educa sobre cabotagem.</td></tr>
+            <tr><td><strong>Meio</strong></td><td>Captura quem demonstrou interesse.</td></tr>
+            <tr><td><strong>Fundo</strong></td><td>Oferta direta para quem já entendeu o problema.</td></tr>
+          </tbody>
+        </table>
+        <div class="mint-box mt-16">
+          <p style="margin:0;">Efeito-chave: <strong>auto-qualificação do público</strong>. Quem chega no BOFU já viu conteúdo, entendeu cabotagem e reconheceu a dor.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-cols mt-24" style="gap: 20px; align-items: start;">
+      <div class="card">
+        <h3 class="mb-16">Interpretação estratégica</h3>
+        <p class="mb-16" style="font-size:18px;">Esse tipo de funil funciona bem porque o mercado de cabotagem ainda precisa ser educado.</p>
+        <table class="data-table" style="margin-top: 6px;">
+          <thead>
+            <tr><th>Característica</th><th>Impacto</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Ticket alto</td><td>1 cliente pode pagar o marketing do ano.</td></tr>
+            <tr><td>Ciclo longo</td><td>Funil precisa educar antes de vender.</td></tr>
+            <tr><td>Poucos clientes</td><td>Qualidade &gt; volume.</td></tr>
+          </tbody>
+        </table>
+        <div class="mint-box mt-16">
+          <p style="margin:0;">Funil ideal: <strong>Meta Ads gera interesse</strong> e <strong>Google Search captura demanda</strong>.</p>
+        </div>
+        <h3 class="mb-8 mt-24">Distribuição ideal de orçamento</h3>
+        <table class="data-table" style="margin-top: 6px;">
+          <thead>
+            <tr><th>Etapa</th><th>% do orçamento</th><th>Objetivo</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Topo (vídeo)</strong></td><td>50%</td><td>Educar mercado</td></tr>
+            <tr><td><strong>Meio (cliques/conteúdo)</strong></td><td>30%</td><td>Capturar interesse</td></tr>
+            <tr><td><strong>Fundo (oferta)</strong></td><td>20%</td><td>Converter</td></tr>
+          </tbody>
+        </table>
+        <h3 class="mb-8 mt-24">Exemplo com R$ 30.000/mês</h3>
+        <table class="data-table" style="margin-top: 6px;">
+          <thead>
+            <tr><th>Etapa</th><th>Investimento</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Topo</td><td>R$ 15.000</td></tr>
+            <tr><td>Meio</td><td>R$ 9.000</td></tr>
+            <tr><td>Fundo</td><td>R$ 6.000</td></tr>
+          </tbody>
+        </table>
+        <div class="alert-box mt-16">
+          <div style="font-size:28px;line-height:1;">💡</div>
+          <div>
+            <p style="margin:0;font-size:17px;">Esse split garante grande volume de vídeo, remarketing forte e BOFU muito qualificado.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <h3 class="mb-8">Visual do funil</h3>
+        <div class="funnel-steps">
+          <div>Impressões</div>
+          <div class="funnel-arrow">↓</div>
+          <div>Thruplays</div>
+          <div class="funnel-arrow">↓</div>
+          <div>Cliques</div>
+          <div class="funnel-arrow">↓</div>
+          <div>Leads</div>
+          <div class="funnel-arrow">↓</div>
+          <div>BOFU qualificados</div>
+          <div class="funnel-arrow">↓</div>
+          <div>Oportunidades</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">LOG-IN</div>
+      <div class="page-number">09</div>
+    </div>
+  </div>
+  <script src="nav-intermodal.js"></script>
+</body>
+</html>

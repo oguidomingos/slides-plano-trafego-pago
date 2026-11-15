@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano Intermodal 2026 - Log-In</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cover-visual {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1vw;
+      padding: 2vw;
+    }
+    .block {
+      background: #ffffff;
+      border-left: 5px solid #10b981;
+      border-radius: 0 10px 10px 0;
+      box-shadow: 0 10px 26px rgba(21, 42, 69, 0.12);
+      padding: 1vw 1.1vw;
+    }
+    .block h3 {
+      font-size: clamp(15px, 1.2vw, 20px);
+      color: #1e293b;
+      margin-bottom: 0.3vw;
+      line-height: 1.2;
+    }
+    .block p {
+      font-size: clamp(12px, 0.95vw, 15px);
+      color: #475569;
+      line-height: 1.4;
+    }
+    .budget {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8vw;
+      margin-top: 0.2vw;
+    }
+    .budget .item {
+      background: #ffffff;
+      border: 1px solid #d9e2ec;
+      border-radius: 10px;
+      padding: 0.8vw;
+      text-align: center;
+      box-shadow: 0 8px 18px rgba(21, 42, 69, 0.08);
+    }
+    .budget .item strong {
+      display: block;
+      color: #1e3a5f;
+      font-size: clamp(18px, 1.4vw, 24px);
+      line-height: 1.1;
+    }
+    .budget .item span {
+      display: block;
+      color: #64748b;
+      font-size: clamp(11px, 0.85vw, 14px);
+      margin-top: 0.2vw;
+      line-height: 1.35;
+    }
+    .plan-points {
+      margin-top: 1.5vw;
+      display: grid;
+      gap: 0.8vw;
+    }
+    .plan-point {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 4px solid #10b981;
+      border-radius: 0 10px 10px 0;
+      padding: 0.9vw 1vw;
+      color: #e6eef6;
+      font-size: clamp(15px, 1.1vw, 19px);
+      line-height: 1.4;
+    }
+    @media (max-width: 980px) {
+      .slide.cover {
+        flex-direction: column;
+      }
+      .slide.cover .left-panel,
+      .slide.cover .right-panel {
+        width: 100%;
+      }
+      .slide.cover .left-panel {
+        min-height: 58vh;
+      }
+      .slide.cover .right-panel {
+        min-height: 42vh;
+      }
+      .budget {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="slide cover">
+    <div class="left-panel">
+      <div class="logo">LOG-IN</div>
+
+      <div class="main-title">
+        <h1>Plano Intermodal 2026</h1>
+        <div class="green-line"></div>
+        <div class="subtitle">Versão objetiva para atração ao estande</div>
+        <div class="description">Foco em consideração e ativação presencial: conteúdos sobre dor logística, landing com oferta útil e mídia orientada para gerar visitas qualificadas durante a Intermodal.</div>
+
+        <div class="plan-points">
+          <div class="plan-point"><strong>Objetivo:</strong> aumentar tráfego qualificado no estande e gerar leads com intenção comercial.</div>
+          <div class="plan-point"><strong>Estratégia:</strong> awareness (Meta/Display/YouTube), consideração (landing + criativos por dor) e fundo de funil (Search + remarketing + Waze).</div>
+          <div class="plan-point"><strong>Diferencial:</strong> oferta tangível com relatório comparativo e brinde para converter interesse em visita presencial.</div>
+        </div>
+
+        <div class="year">Intermodal South America 2026</div>
+      </div>
+
+      <div></div>
+    </div>
+
+    <div class="right-panel">
+      <div class="cover-visual">
+        <div class="block">
+          <h3>Pilar 1: Awareness</h3>
+          <p>Anunciar a presença da Log-In na feira para público de logística e supply chain, com geolocalização próxima ao Distrito Anhembi.</p>
+        </div>
+        <div class="block">
+          <h3>Pilar 2: Consideração</h3>
+          <p>Landing com relatório comparativo e captação de dados. Criativos com ângulos de custo, risco e escalabilidade para elevar CTR e clique qualificado.</p>
+        </div>
+        <div class="block">
+          <h3>Pilar 3: Ativação</h3>
+          <p>Search e remarketing para converter interesse em agendamento e presença no estande, com reforço de navegação via Waze nos dias do evento.</p>
+        </div>
+
+        <div class="budget">
+          <div class="item">
+            <strong>R$ 1.500</strong>
+            <span>Awareness</span>
+          </div>
+          <div class="item">
+            <strong>R$ 6.000</strong>
+            <span>Consideração + brinde</span>
+          </div>
+          <div class="item">
+            <strong>R$ 3.000</strong>
+            <span>Search + remarketing + Waze</span>
+          </div>
+          <div class="item">
+            <strong>R$ 10.500</strong>
+            <span>Total recomendado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="nav.js"></script>
+</body>
+</html>

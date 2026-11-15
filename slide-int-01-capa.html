@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intermodal - Capa</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cover-visual {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.2vw;
+    }
+    .main-icon {
+      font-size: clamp(80px, 11vw, 170px);
+      filter: drop-shadow(0 18px 40px rgba(0,0,0,0.14));
+    }
+    .icon-row {
+      display: flex;
+      gap: 1.4vw;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .icon-pill {
+      background: #fff;
+      color: #1e3a5f;
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-size: clamp(14px, 1.05vw, 18px);
+      font-weight: 600;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide cover">
+    <div class="left-panel">
+      <div class="logo">LOG-IN</div>
+
+      <div class="main-title">
+        <h1>Plano Intermodal 2026</h1>
+        <div class="green-line"></div>
+        <div class="subtitle">Estratégia de mídia para gerar visita ao estande</div>
+        <div class="description">Versão objetiva com foco em consideração, ativação presencial e geração de leads qualificados durante a Intermodal South America.</div>
+        <div class="year">14 a 16 de abril de 2026</div>
+      </div>
+
+      <div></div>
+    </div>
+
+    <div class="right-panel">
+      <div class="cover-visual">
+        <div class="main-icon">🚢</div>
+        <div class="icon-row">
+          <div class="icon-pill">Meta Ads</div>
+          <div class="icon-pill">Google</div>
+          <div class="icon-pill">Waze</div>
+          <div class="icon-pill">Landing + Brinde</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="nav-intermodal.js"></script>
+</body>
+</html>

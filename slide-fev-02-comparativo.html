@@ -3,76 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Slide 02 - Comparativo Direto</title>
+  <title>Slide 02 - Comparativo Fev BOFU x Legado</title>
   <link rel="stylesheet" href="styles.css">
   <style>
     .comparison-table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 3vw;
-      font-size: clamp(16px, 1.8vw, 28px);
+      margin-top: 20px;
+      font-size: clamp(15px, 1.4vw, 22px);
     }
     .comparison-table th, .comparison-table td {
-      padding: clamp(12px, 1.5vw, 24px);
+      border-bottom: 1px solid #d8e1ea;
+      padding: 14px;
       text-align: left;
-      border-bottom: 1px solid var(--bg-card-alt);
     }
     .comparison-table th {
-      color: var(--text-muted);
-      font-weight: 500;
+      color: var(--text-medium);
       text-transform: uppercase;
+      font-size: clamp(12px, 1vw, 16px);
       letter-spacing: 1px;
     }
-    .comparison-table td.highlight {
-      color: var(--primary-blue);
-      font-weight: 600;
-      background-color: rgba(59, 130, 246, 0.05);
-    }
-    .comparison-table td.legacy {
-      color: var(--text-medium);
-    }
+    .bofu { color: #065f46; font-weight: 700; background: #ecfdf5; }
+    .legacy { color: #7f1d1d; background: #fef2f2; }
   </style>
 </head>
 <body>
   <div class="slide content">
     <div class="slide-header">
-      <div class="section-label" contenteditable="true">RESULTADOS - FEVEREIRO 2026</div>
-      <h1 class="slide-title" contenteditable="true">1️⃣ Comparativo Direto 📊</h1>
+      <div class="section-label" contenteditable="true">COMPARATIVO REAL DAS CAMPANHAS - FEVEREIRO 2026</div>
+      <h1 class="slide-title" contenteditable="true">BOFU vs Legado (mesmo nível de investimento)</h1>
       <div class="title-line"></div>
     </div>
 
-    <div class="card" style="padding: clamp(24px, 4vw, 60px);">
+    <div class="card" style="padding: 24px;">
       <table class="comparison-table">
         <thead>
           <tr>
             <th contenteditable="true">Indicador</th>
-            <th style="color: var(--primary-blue);" contenteditable="true">Search BOFU (TRIK) 🎯</th>
-            <th contenteditable="true">Search Legado 📉</th>
+            <th contenteditable="true">BOFU (Log-In Cabotagem BOFU)</th>
+            <th contenteditable="true">Legado ([TT] Conversao | Cabotagem | Search)</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td contenteditable="true"><strong>Investimento (R$)</strong></td>
-            <td class="highlight" contenteditable="true">4.963</td>
-            <td class="legacy" contenteditable="true">6.014</td>
-          </tr>
-          <tr>
-            <td contenteditable="true"><strong>CTR</strong></td>
-            <td class="highlight" contenteditable="true">18,26%</td>
-            <td class="legacy" contenteditable="true">8,19%</td>
-          </tr>
-          <tr>
-            <td contenteditable="true"><strong>CPC Médio</strong></td>
-            <td class="highlight" contenteditable="true">R$ 3,32</td>
-            <td class="legacy" contenteditable="true">R$ 8,37</td>
-          </tr>
-          <tr>
-            <td contenteditable="true"><strong>Conversões (leads)</strong></td>
-            <td class="highlight" contenteditable="true">48</td>
-            <td class="legacy" contenteditable="true">42</td>
-          </tr>
+          <tr><td contenteditable="true">Investimento</td><td class="bofu" contenteditable="true">R$ 7.286</td><td class="legacy" contenteditable="true">R$ 7.091</td></tr>
+          <tr><td contenteditable="true">Impressões</td><td class="bofu" contenteditable="true">12.856</td><td class="legacy" contenteditable="true">10.038</td></tr>
+          <tr><td contenteditable="true">Cliques</td><td class="bofu" contenteditable="true">2.744</td><td class="legacy" contenteditable="true">827</td></tr>
+          <tr><td contenteditable="true">CTR</td><td class="bofu" contenteditable="true">21,34%</td><td class="legacy" contenteditable="true">8,24%</td></tr>
+          <tr><td contenteditable="true">CPC médio</td><td class="bofu" contenteditable="true">R$ 2,66</td><td class="legacy" contenteditable="true">R$ 8,57</td></tr>
+          <tr><td contenteditable="true">Conversões</td><td class="bofu" contenteditable="true">115 leads</td><td class="legacy" contenteditable="true">52 leads</td></tr>
+          <tr><td contenteditable="true">CPA</td><td class="bofu" contenteditable="true">R$ 63,36/lead</td><td class="legacy" contenteditable="true">R$ 136,36/lead</td></tr>
         </tbody>
       </table>
+    </div>
+
+    <div class="highlight-box mt-24" style="text-align: left; background: #0f766e;">
+      <p style="margin: 0; color: white; font-size: clamp(18px, 1.6vw, 26px);" contenteditable="true">Investimento praticamente idêntico (R$ 195 de diferença), com 2,2x mais leads, CPA 53% menor e CTR 2,6x superior na BOFU.</p>
     </div>
 
     <div class="slide-footer">

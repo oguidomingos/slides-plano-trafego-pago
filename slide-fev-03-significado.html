@@ -3,58 +3,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Slide 03 - O Que Isso Significa</title>
+  <title>Slide 03 - Comparação Janeiro x Fevereiro</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .kpi { background: #fff; border: 1px solid #d9e3ee; border-radius: 14px; padding: 16px; }
+    .kpi .label { color: var(--text-light); font-size: clamp(13px, 1vw, 16px); text-transform: uppercase; letter-spacing: 0.8px; }
+    .kpi .vals { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; align-items: baseline; }
+    .jan { color: #7c2d12; font-weight: 600; }
+    .fev { color: #065f46; font-weight: 700; }
+    .delta { color: #1d4ed8; font-size: clamp(14px, 1vw, 18px); font-weight: 600; }
+  </style>
 </head>
 <body>
   <div class="slide content">
     <div class="slide-header">
-      <div class="section-label" contenteditable="true">ANÁLISE DE DADOS</div>
-      <h1 class="slide-title" contenteditable="true">2️⃣ O Que Isso Significa 🔵</h1>
+      <div class="section-label" contenteditable="true">COMPARAÇÃO MENSAL</div>
+      <h1 class="slide-title" contenteditable="true">Janeiro vs Fevereiro (campanha de cabotagem)</h1>
       <div class="title-line"></div>
     </div>
 
-    <div class="two-cols" style="align-items: stretch; gap: 3vw;">
-      <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 style="color: var(--primary-blue); margin-bottom: 1.5vw;" contenteditable="true">CTR 2,23x maior 📈</h3>
-          <p contenteditable="true">Nossa campanha tem muito mais aderência à intenção de busca.</p>
-          <div class="highlight-box mt-24 mb-24" style="background: rgba(59, 130, 246, 0.1); border-left: 4px solid var(--primary-blue);">
-            <p style="margin: 0; font-weight: 600; color: var(--primary-blue);" contenteditable="true">18,26% vs 8,19%</p>
-          </div>
-          <p contenteditable="true">Isso indica:</p>
-          <ul style="line-height: 1.6; padding-left: 24px;">
-            <li contenteditable="true">Melhor correspondência entre palavra-chave e anúncio</li>
-            <li contenteditable="true">Melhor qualificação do tráfego</li>
-            <li contenteditable="true">Maior dominância sobre o mercado de cabotagem</li>
-          </ul>
-        </div>
+    <div class="card" style="padding: 24px; border-left-color: #1d4ed8; margin-bottom: 18px;">
+      <p style="margin: 0;" contenteditable="true"><strong>Base Janeiro (01-31 jan 2026):</strong> cliques 2.282, impressões 38.797, CTR 5,88%, CPC R$ 7,59, custo R$ 17.321,53, conversões 96,50, custo/conv R$ 179,50.</p>
+      <p style="margin: 8px 0 0 0;" contenteditable="true"><strong>Base Fevereiro (BOFU):</strong> cliques 2.744, impressões 12.856, CTR 21,34%, CPC R$ 2,66, custo R$ 7.286, conversões 115, CPA R$ 63,36.</p>
+    </div>
+
+    <div class="grid">
+      <div class="kpi">
+        <div class="label" contenteditable="true">Cliques</div>
+        <div class="vals"><span class="jan" contenteditable="true">Jan: 2.282</span><span class="fev" contenteditable="true">Fev: 2.744</span><span class="delta" contenteditable="true">+20,3%</span></div>
       </div>
-
-      <div style="display: flex; flex-direction: column; gap: 3vw;">
-        <div class="card flex-1">
-          <h3 style="color: var(--primary-blue); margin-bottom: 1.5vw;" contenteditable="true">CPC 60% mais barato 💸</h3>
-          <p contenteditable="true"><strong>R$ 3,32 vs R$ 8,37</strong></p>
-          <p class="mt-16" contenteditable="true">Mesmo com estrutura mais fechada, conseguimos:</p>
-          <ul style="line-height: 1.6; padding-left: 24px;">
-            <li contenteditable="true">Melhor índice de qualidade</li>
-            <li contenteditable="true">Melhor posicionamento no leilão</li>
-            <li contenteditable="true">Mais cliques com menos investimento</li>
-          </ul>
-        </div>
-
-        <div class="card flex-1" style="border: 2px solid var(--primary-blue);">
-          <h3 style="color: var(--primary-blue); margin-bottom: 1.5vw;" contenteditable="true">Mais conversões com menos verba 🎯</h3>
-          <ul style="line-height: 1.6; padding-left: 24px; margin-bottom: 1.5vw;">
-            <li contenteditable="true"><strong>48</strong> conversões com R$ 4.963</li>
-            <li contenteditable="true"><strong>42</strong> conversões com R$ 6.014</li>
-          </ul>
-          <div style="display: flex; flex-wrap: wrap; gap: 16px;">
-            <span contenteditable="true">✔ Investimos menos</span>
-            <span contenteditable="true">✔ Geramos mais leads</span>
-            <span contenteditable="true">✔ Fomos mais eficientes</span>
-          </div>
-        </div>
+      <div class="kpi">
+        <div class="label" contenteditable="true">Conversões</div>
+        <div class="vals"><span class="jan" contenteditable="true">Jan: 96,50</span><span class="fev" contenteditable="true">Fev: 115</span><span class="delta" contenteditable="true">+19,2%</span></div>
+      </div>
+      <div class="kpi">
+        <div class="label" contenteditable="true">CTR</div>
+        <div class="vals"><span class="jan" contenteditable="true">Jan: 5,88%</span><span class="fev" contenteditable="true">Fev: 21,34%</span><span class="delta" contenteditable="true">3,6x maior</span></div>
+      </div>
+      <div class="kpi">
+        <div class="label" contenteditable="true">CPC médio</div>
+        <div class="vals"><span class="jan" contenteditable="true">Jan: R$ 7,59</span><span class="fev" contenteditable="true">Fev: R$ 2,66</span><span class="delta" contenteditable="true">-64,9%</span></div>
+      </div>
+      <div class="kpi">
+        <div class="label" contenteditable="true">Custo / Conversao</div>
+        <div class="vals"><span class="jan" contenteditable="true">Jan: R$ 179,50</span><span class="fev" contenteditable="true">Fev: R$ 63,36</span><span class="delta" contenteditable="true">-64,7%</span></div>
+      </div>
+      <div class="kpi">
+        <div class="label" contenteditable="true">Investimento</div>
+        <div class="vals"><span class="jan" contenteditable="true">Jan: R$ 17.321,53</span><span class="fev" contenteditable="true">Fev: R$ 7.286</span><span class="delta" contenteditable="true">-57,9%</span></div>
       </div>
     </div>
 

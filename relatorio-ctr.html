@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório de CTR - Log-In</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cover-visual {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.6vw;
+      padding: 2.2vw;
+    }
+    .proof-card {
+      width: min(42vw, 760px);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 16px 40px rgba(21, 42, 69, 0.2);
+      border: 1px solid #d9e2ec;
+    }
+    .proof-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .proof-caption {
+      font-size: clamp(12px, 0.95vw, 14px);
+      color: #475569;
+      padding: 10px 12px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9vw;
+      width: min(42vw, 760px);
+    }
+    .mini-stat {
+      background: #ffffff;
+      border-radius: 10px;
+      border: 1px solid #d9e2ec;
+      padding: 0.9vw;
+      box-shadow: 0 8px 24px rgba(21, 42, 69, 0.1);
+    }
+    .mini-stat strong {
+      display: block;
+      color: #1e3a5f;
+      font-size: clamp(20px, 1.8vw, 28px);
+      line-height: 1.1;
+      margin-bottom: 0.2vw;
+    }
+    .mini-stat span {
+      display: block;
+      color: #64748b;
+      font-size: clamp(12px, 0.95vw, 15px);
+      line-height: 1.35;
+    }
+    .report-points {
+      margin-top: 1.5vw;
+      display: grid;
+      gap: 0.8vw;
+    }
+    .report-point {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 4px solid #10b981;
+      border-radius: 0 10px 10px 0;
+      padding: 0.9vw 1vw;
+      color: #e6eef6;
+      font-size: clamp(15px, 1.1vw, 19px);
+      line-height: 1.4;
+    }
+    @media (max-width: 980px) {
+      .slide.cover {
+        flex-direction: column;
+      }
+      .slide.cover .left-panel,
+      .slide.cover .right-panel {
+        width: 100%;
+      }
+      .slide.cover .left-panel {
+        min-height: 58vh;
+      }
+      .slide.cover .right-panel {
+        min-height: 42vh;
+      }
+      .proof-card,
+      .mini-stats {
+        width: min(92vw, 760px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="slide cover">
+    <div class="left-panel">
+      <div class="logo">LOG-IN</div>
+
+      <div class="main-title">
+        <h1>Relatório de CTR - Meta Ads</h1>
+        <div class="green-line"></div>
+        <div class="subtitle">Resumo rápido (10/02/2026 a 11/03/2026)</div>
+        <div class="description">Os criativos com proposta de valor clara performaram melhor: Escalabilidade, Riscos Operacionais e comparação com rodoviário. Todos mantiveram CPC abaixo de R$ 0,30.</div>
+
+        <div class="report-points">
+          <div class="report-point"><strong>Melhor CTR:</strong> Carrossel: Escalabilidade (6,81%).</div>
+          <div class="report-point"><strong>Segundo destaque:</strong> Peça 13 (5,87%), indicando aderência por vertical.</div>
+          <div class="report-point"><strong>Ação recomendada:</strong> escalar os três ângulos vencedores e manter Diagnóstico Gratuito para remarketing.</div>
+        </div>
+
+        <div class="year">Atualizado em março de 2026</div>
+      </div>
+
+      <div></div>
+    </div>
+
+    <div class="right-panel">
+      <div class="cover-visual">
+        <div class="proof-card">
+          <img src="ctr-meta-screenshot.svg" alt="Captura do gerenciador de anúncios com métricas de CTR dos criativos da campanha">
+          <div class="proof-caption">Imagem de referência do relatório de anúncios. Assim que você me passar o arquivo real da captura, eu troco aqui direto.</div>
+        </div>
+
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <strong>6,81%</strong>
+            <span>CTR único de Escalabilidade</span>
+          </div>
+          <div class="mini-stat">
+            <strong>5,87%</strong>
+            <span>CTR único da Peça 13</span>
+          </div>
+          <div class="mini-stat">
+            <strong>R$ 0,22</strong>
+            <span>Menor CPC observado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="nav.js"></script>
+</body>
+</html>
